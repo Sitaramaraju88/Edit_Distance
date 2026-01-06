@@ -43,7 +43,7 @@ app.post('/compare', (req, res) => {
   const distance = editDistance(str1, str2)
   res.json({ str1, str2, distance })
 })
-
-app.listen(3000, () => {
+let PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
   console.log('Server is running on http://localhost:3000')
 })
